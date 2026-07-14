@@ -31,7 +31,6 @@ public class HotelBookingController {
 		return service.doBooking(request);
 	}
 	
-	
 	//getstatus
 	@GetMapping("/getstatus/{bookingNumber}")
 	
